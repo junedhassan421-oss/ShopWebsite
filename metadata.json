@@ -1,0 +1,6 @@
+{
+  "name": "RAZA FABRICATION",
+  "description": "Steel and Iron Fabrication Workshop in Rangadibba, Regent Market, Sundargarh, Odisha. Custom gates, railings, window grills, steel swings, and structural metalwork.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
