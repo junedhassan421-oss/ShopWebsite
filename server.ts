@@ -36,6 +36,8 @@ initializeDatabase();
 
 const isServerlessRuntime = Boolean(
   process.env.NETLIFY ||
+    process.env.VERCEL ||
+    process.env.VERCEL_ENV ||
     process.env.AWS_LAMBDA_FUNCTION_NAME ||
     process.env.LAMBDA_TASK_ROOT
 );
