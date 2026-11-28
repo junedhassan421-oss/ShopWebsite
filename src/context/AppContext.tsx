@@ -301,7 +301,7 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const buildGoogleMapsUrl = useCallback(() => {
-    return 'https://maps.app.goo.gl/QcyKj3rxCRUCgvfT6';
+    return 'https://share.google/OUFA8TqRMAgmXNJgY';
   }, []);
 
   return (
