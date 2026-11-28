@@ -301,10 +301,8 @@ export function AppProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const buildGoogleMapsUrl = useCallback(() => {
-    return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(
-      `${settings.businessName}, ${settings.address}`
-    )}`;
-  }, [settings.businessName, settings.address]);
+    return 'https://maps.app.goo.gl/QcyKj3rxCRUCgvfT6';
+  }, []);
 
   return (
     <AppContext.Provider
